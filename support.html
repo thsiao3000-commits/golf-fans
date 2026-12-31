@@ -41,9 +41,15 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <h2>Where are my videos stored? How do I delete them?</h2>
 <p>Only on your device. Nothing is uploaded. To delete everything, use Settings &gt; Delete all records, or delete the app.</p>
 <h2>Why does the app ask for Bluetooth?</h2>
-<p>It asks only if you turn on &quot;Use a launch monitor&quot; in Settings. The app then connects over Bluetooth to a compatible golf launch monitor that you own and, in continuous practice, shows an estimated carry distance and deviation after each shot. Only one Bluetooth launch monitor model is supported for now; it is listed under Launch monitor in the app&#x27;s Settings. The feature is optional and off by default, and everything else works without it. The readings stay on your device.</p>
+<p>It asks only if you turn on &quot;Use a launch monitor&quot; in Settings. The app then connects over Bluetooth to a compatible golf launch monitor that you own and, in continuous practice, shows the ball speed and club speed, and an estimated carry, total and deviation, after each shot. Only one Bluetooth launch monitor model is supported for now; it is listed under Launch monitor in the app&#x27;s Settings. The feature is optional and off by default, and everything else works without it. The readings stay on your device, unless you turn on one of the watch options described below, which add that shot&#x27;s numbers to the result text.</p>
 <h2>The launch monitor won&#x27;t connect, or the numbers differ from another app.</h2>
-<p>The app can usually connect while other apps that use the launch monitor are open, so you do not need to close them first. If it won&#x27;t connect, or no numbers ever appear, fully close those apps, restart the launch monitor, and connect again from Settings. The carry and deviation are estimates that this app calculates from the launch data, so they will not exactly match the numbers in other apps. If it still does not connect, open Settings &gt; Debug &gt; Detection log, tap Share, and send the file.</p>
+<p>The app can usually connect while other apps that use the launch monitor are open, so you do not need to close them first. If it won&#x27;t connect, or no numbers ever appear, fully close those apps, restart the launch monitor, and connect again from Settings. The carry, total and deviation are estimates that this app calculates from the launch data, so they will not exactly match the numbers in other apps. If it still does not connect, open Settings &gt; Debug &gt; Detection log, tap Share, and send the file.</p>
+<h2>Can I see each result on my watch?</h2>
+<p>Yes, with two options under Continuous practice in Settings. Both are off by default. For Apple Watch, turn on &quot;Show results on Apple Watch&quot;: continuous practice then runs a Live Activity that shows each swing&#x27;s result, and a paired Apple Watch shows it in the Smart Stack. For other smartwatches that show your notifications, turn on &quot;Send results as notifications&quot;: each counted swing is sent as a notification. Apple Watch does not receive these notifications while you practice, so use the first option for it. Each result is a few lines of text: the result, the one thing to do on the next swing and the tempo ratio, plus that shot&#x27;s numbers when a launch monitor is connected.</p>
+<h2>Nothing appears on my watch.</h2>
+<p>Check that the option is on in the app&#x27;s Settings and that the system allows it: notifications for GOLF FANS for the notification option, or Live Activities for GOLF FANS for the Apple Watch option. When the system has turned one of these off, the app says so under the switch. Then check that your watch is set to show notifications, or Live Activities, from your device. If nothing appears after that, open Settings &gt; Debug &gt; Detection log right after practicing, tap Share, and send the file.</p>
+<h2>My device plays a sound with every result.</h2>
+<p>With &quot;Show results on Apple Watch&quot; on, &quot;When a new result arrives&quot; starts out as Alert: the system alerts you to each new result, and your device plays the system notification sound with it. Choose No alert in the same place and only the content changes, without a sound.</p>
 <h2>Something went wrong during continuous practice.</h2>
 <p>Open Settings &gt; Debug &gt; Detection log right after it happens, tap Share, and send the file with a short description of what you saw.</p>
 <h2>Contact</h2>
@@ -62,9 +68,15 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <h2>影片存在哪裡？怎麼刪除？</h2>
 <p>只存在你的裝置上，不會上傳。要全部刪除，用「設定 → 刪除所有紀錄」，或直接刪掉 App。</p>
 <h2>App 為什麼要求藍牙權限？</h2>
-<p>只有在你到設定裡打開「使用模擬器」時才會要求。打開之後，App 用藍牙連接你自己的、相容的高爾夫模擬器（擊球監測器），連續練習時每一球打完會顯示估算的飛行距離與偏移角度。目前只支援一款藍牙模擬器，機型列在 App 設定的「模擬器」裡。這個功能是選用的，預設是關的，不打開也不影響其他功能。讀到的數值只留在你的裝置上。</p>
+<p>只有在你到設定裡打開「使用模擬器」時才會要求。打開之後，App 用藍牙連接你自己的、相容的高爾夫模擬器（擊球監測器），連續練習時每一球打完會顯示球速、桿頭速度，以及估算的飛行距離、總距離與偏移角度。目前只支援一款藍牙模擬器，機型列在 App 設定的「模擬器」裡。這個功能是選用的，預設是關的，不打開也不影響其他功能。讀到的數值只留在你的裝置上；打開下面說的手錶選項時，結果的文字裡會帶上那一球的數字。</p>
 <h2>模擬器連不上，或數字和別的 App 不一樣。</h2>
-<p>其他會用到模擬器的 App 開著時，這個 App 通常也連得上，不用先關掉。連不上或一直沒有數字的話，把那些 App 整個關掉、模擬器重新開機，再從設定重新連接。飛行距離與偏移角度是這個 App 用擊球資料估算的，不會和別的 App 的數字完全一樣。還是連不上的話，打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案寄過來。</p>
+<p>其他會用到模擬器的 App 開著時，這個 App 通常也連得上，不用先關掉。連不上或一直沒有數字的話，把那些 App 整個關掉、模擬器重新開機，再從設定重新連接。飛行距離、總距離與偏移角度是這個 App 用擊球資料估算的，不會和別的 App 的數字完全一樣。還是連不上的話，打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案寄過來。</p>
+<h2>可以在手錶上看每一桿的結果嗎？</h2>
+<p>可以，設定的「連續練習」底下有兩個選項，預設都是關的。Apple Watch：打開「在 Apple Watch 上顯示結果」，連續練習時每一桿的結果會放進即時動態，配對的 Apple Watch 會顯示在智慧型疊放裡。其他會顯示通知的智慧手錶：打開「把結果送成通知」，每算成一桿就送一則通知。Apple Watch 在練習中收不到這些通知，所以請用第一個選項。每一則結果是幾行字：結果、下一桿要做的事與節奏比；連著模擬器時還有那一球的數字。</p>
+<h2>手錶上沒有出現結果。</h2>
+<p>先確認 App 設定裡的選項開著，而且系統允許：通知那個選項看 GOLF FANS 的通知，Apple Watch 那個選項看 GOLF FANS 的即時動態。系統把它關掉時，App 會在開關底下說明。再確認手錶設定成會顯示來自你裝置的通知或即時動態。還是沒有的話，練習完馬上打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案寄過來。</p>
+<h2>每一桿的結果出來時，裝置都會響一聲。</h2>
+<p>打開「在 Apple Watch 上顯示結果」之後，「新的結果出來時」一開始是「提醒」：每一桿新的結果系統都會提醒你，裝置也會跟著響一聲系統的通知聲。在同一個地方改成「不提醒」，就只換內容、不出聲。</p>
 <h2>連續練習時出了狀況。</h2>
 <p>發生之後馬上打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案連同你看到的狀況一起寄過來。</p>
 <h2>聯絡方式</h2>
@@ -83,9 +95,15 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <h2>動画はどこに保存されますか？削除するには？</h2>
 <p>お使いの端末にだけ保存され、アップロードされません。すべて削除するには、「設定 → すべての記録を削除」を使うか、アプリを削除してください。</p>
 <h2>アプリがBluetoothの許可を求めるのはなぜですか？</h2>
-<p>設定で「弾道測定器を使う」をオンにした場合にだけ求めます。オンにすると、アプリはお持ちの対応するゴルフ用弾道測定器にBluetoothで接続し、連続練習で1球ごとに推定のキャリーと方向のずれを表示します。現在対応しているBluetooth弾道測定器は1機種だけで、機種はアプリの設定の「弾道測定器」に表示されます。この機能は任意で、初期設定ではオフです。オンにしなくても、ほかの機能はそのまま使えます。読み取った数値はお使いの端末の外には出ません。</p>
+<p>設定で「弾道測定器を使う」をオンにした場合にだけ求めます。オンにすると、アプリはお持ちの対応するゴルフ用弾道測定器にBluetoothで接続し、連続練習で1球ごとにボール初速とヘッドスピード、推定のキャリー、トータル、方向のずれを表示します。現在対応しているBluetooth弾道測定器は1機種だけで、機種はアプリの設定の「弾道測定器」に表示されます。この機能は任意で、初期設定ではオフです。オンにしなくても、ほかの機能はそのまま使えます。読み取った数値はお使いの端末の外には出ません。ただし、下記のウォッチ向けのオプションをオンにすると、結果の文面にその1球の数値が加わります。</p>
 <h2>弾道測定器に接続できない、または数値がほかのアプリと違う。</h2>
-<p>弾道測定器を使うほかのアプリを開いたままでも、通常は接続できます。先に終了する必要はありません。接続できない、または数値が出ないままのときは、それらのアプリを完全に終了し、弾道測定器を再起動してから、設定でもう一度接続してください。キャリーと方向のずれは、このアプリが打ち出しデータから推定した値なので、ほかのアプリの数値とは完全には一致しません。それでも接続できない場合は、「設定 → デバッグ → 検出ログ」を開き、「共有」をタップしてファイルを送ってください。</p>
+<p>弾道測定器を使うほかのアプリを開いたままでも、通常は接続できます。先に終了する必要はありません。接続できない、または数値が出ないままのときは、それらのアプリを完全に終了し、弾道測定器を再起動してから、設定でもう一度接続してください。キャリー、トータル、方向のずれは、このアプリが打ち出しデータから推定した値なので、ほかのアプリの数値とは完全には一致しません。それでも接続できない場合は、「設定 → デバッグ → 検出ログ」を開き、「共有」をタップしてファイルを送ってください。</p>
+<h2>スイングごとの結果をウォッチで見られますか？</h2>
+<p>はい。設定の「連続練習」に2つのオプションがあり、どちらも初期設定ではオフです。Apple Watchの場合は「Apple Watchに結果を表示」をオンにします。連続練習中、スイングごとの結果がライブアクティビティに表示され、ペアリングしたApple Watchではスマートスタックに表示されます。通知を表示できるそのほかのスマートウォッチの場合は「結果を通知で送る」をオンにします。1スイングとして数えるたびに通知が1件送られます。Apple Watchには練習中にこの通知が届かないため、1つ目のオプションを使ってください。結果は数行の文面で、結果、次のスイングで行うこと、テンポの比率、弾道測定器に接続しているときはその1球の数値です。</p>
+<h2>ウォッチに結果が表示されません。</h2>
+<p>アプリの設定でオプションがオンになっていること、システムで許可されていることを確認してください。通知のオプションならGOLF FANSの通知、Apple WatchのオプションならGOLF FANSのライブアクティビティです。システム側でオフになっている場合は、アプリのスイッチの下に説明が表示されます。次に、ウォッチがお使いの端末からの通知またはライブアクティビティを表示する設定になっているか確認してください。それでも表示されない場合は、練習の直後に「設定 → デバッグ → 検出ログ」を開き、「共有」をタップしてファイルを送ってください。</p>
+<h2>結果が出るたびに端末から音が鳴ります。</h2>
+<p>「Apple Watchに結果を表示」をオンにすると、「新しい結果が出たとき」は最初「知らせる」になっています。新しい結果が出るたびにシステムが知らせ、端末でもシステムの通知音が鳴ります。同じ場所で「知らせない」を選ぶと、内容だけが切り替わり、音は鳴りません。</p>
 <h2>連続練習中に問題が起きました。</h2>
 <p>起きた直後に「設定 → デバッグ → 検出ログ」を開き、「共有」をタップして、見えた状況の説明と一緒にファイルを送ってください。</p>
 <h2>お問い合わせ</h2>
@@ -104,9 +122,15 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <h2>영상은 어디에 저장되나요? 어떻게 삭제하나요?</h2>
 <p>사용자의 기기에만 저장되며 업로드되지 않습니다. 모두 삭제하려면 &#x27;설정 → 모든 기록 삭제&#x27;를 사용하거나 앱을 삭제하세요.</p>
 <h2>앱이 블루투스 권한을 요청하는 이유는 무엇인가요?</h2>
-<p>설정에서 &#x27;론치 모니터 사용&#x27;을 켰을 때만 요청합니다. 켜면 앱이 사용자가 가진 호환되는 골프 론치 모니터에 블루투스로 연결하고, 연속 연습에서 샷마다 추정한 캐리와 방향 편차를 보여 줍니다. 현재는 블루투스 론치 모니터 한 가지 기종만 지원하며, 기종은 앱 설정의 &#x27;론치 모니터&#x27;에 나와 있습니다. 이 기능은 선택 사항이며 기본적으로 꺼져 있고, 켜지 않아도 다른 기능은 그대로 쓸 수 있습니다. 읽어 온 수치는 사용자의 기기 밖으로 나가지 않습니다.</p>
+<p>설정에서 &#x27;론치 모니터 사용&#x27;을 켰을 때만 요청합니다. 켜면 앱이 사용자가 가진 호환되는 골프 론치 모니터에 블루투스로 연결하고, 연속 연습에서 샷마다 볼 스피드와 클럽 스피드, 추정한 캐리, 토탈, 방향 편차를 보여 줍니다. 현재는 블루투스 론치 모니터 한 가지 기종만 지원하며, 기종은 앱 설정의 &#x27;론치 모니터&#x27;에 나와 있습니다. 이 기능은 선택 사항이며 기본적으로 꺼져 있고, 켜지 않아도 다른 기능은 그대로 쓸 수 있습니다. 읽어 온 수치는 사용자의 기기 밖으로 나가지 않습니다. 다만 아래에서 설명하는 워치 옵션을 켜면 결과 내용에 그 샷의 수치가 포함됩니다.</p>
 <h2>론치 모니터가 연결되지 않거나, 수치가 다른 앱과 다릅니다.</h2>
-<p>론치 모니터를 사용하는 다른 앱이 열려 있어도 보통은 연결되므로 먼저 종료할 필요가 없습니다. 연결되지 않거나 수치가 계속 나오지 않으면 그 앱들을 완전히 종료하고 론치 모니터를 다시 켠 뒤 설정에서 다시 연결해 보세요. 캐리와 방향 편차는 이 앱이 발사 데이터로 추정한 값이므로 다른 앱의 수치와 완전히 같지는 않습니다. 그래도 연결되지 않으면 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러 파일을 보내 주세요.</p>
+<p>론치 모니터를 사용하는 다른 앱이 열려 있어도 보통은 연결되므로 먼저 종료할 필요가 없습니다. 연결되지 않거나 수치가 계속 나오지 않으면 그 앱들을 완전히 종료하고 론치 모니터를 다시 켠 뒤 설정에서 다시 연결해 보세요. 캐리, 토탈, 방향 편차는 이 앱이 발사 데이터로 추정한 값이므로 다른 앱의 수치와 완전히 같지는 않습니다. 그래도 연결되지 않으면 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러 파일을 보내 주세요.</p>
+<h2>스윙마다의 결과를 워치에서 볼 수 있나요?</h2>
+<p>네. 설정의 &#x27;연속 연습&#x27; 아래에 옵션이 두 가지 있으며, 둘 다 기본적으로 꺼져 있습니다. Apple Watch라면 &#x27;Apple Watch에 결과 표시&#x27;를 켜세요. 연속 연습 중에 스윙마다의 결과가 실시간 현황에 표시되고, 페어링된 Apple Watch는 이를 스마트 스택에 표시합니다. 알림을 표시하는 다른 스마트워치라면 &#x27;결과를 알림으로 보내기&#x27;를 켜세요. 스윙 한 번으로 셀 때마다 알림이 하나 전송됩니다. Apple Watch는 연습 중에 이 알림을 받지 못하므로 첫 번째 옵션을 사용하세요. 결과는 몇 줄의 내용으로, 결과, 다음 스윙에서 할 일, 템포 비율이며, 론치 모니터가 연결되어 있으면 그 샷의 수치도 포함됩니다.</p>
+<h2>워치에 결과가 나타나지 않습니다.</h2>
+<p>앱 설정에서 옵션이 켜져 있는지, 시스템에서 허용되어 있는지 확인하세요. 알림 옵션이라면 GOLF FANS의 알림, Apple Watch 옵션이라면 GOLF FANS의 실시간 현황입니다. 시스템에서 꺼져 있으면 앱의 스위치 아래에 안내가 표시됩니다. 그런 다음 워치가 사용자 기기의 알림 또는 실시간 현황을 표시하도록 설정되어 있는지 확인하세요. 그래도 나타나지 않으면 연습 직후에 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러 파일을 보내 주세요.</p>
+<h2>결과가 나올 때마다 기기에서 소리가 납니다.</h2>
+<p>&#x27;Apple Watch에 결과 표시&#x27;를 켜면 &#x27;새 결과가 나올 때&#x27;가 처음에는 &#x27;알림&#x27;으로 되어 있습니다. 새 결과가 나올 때마다 시스템이 알려 주고, 기기에서도 시스템 알림음이 울립니다. 같은 곳에서 &#x27;알리지 않음&#x27;을 고르면 내용만 바뀌고 소리는 나지 않습니다.</p>
 <h2>연속 연습 중에 문제가 생겼습니다.</h2>
 <p>문제가 생긴 직후에 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러, 본 상황에 대한 설명과 함께 파일을 보내 주세요.</p>
 <h2>문의</h2>
