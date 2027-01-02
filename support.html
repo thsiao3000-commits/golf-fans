@@ -39,7 +39,7 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <h2>How accurate is it?</h2>
 <p>The app sees only the large joints of the body, and its judging limits are initial values that have not been calibrated against a large set of labeled videos. Treat the results as a reference for practice, not a coach&#x27;s diagnosis.</p>
 <h2>Where are my videos stored? How do I delete them?</h2>
-<p>Only on your device. Nothing is uploaded. To delete everything, use Settings &gt; Delete all records, or delete the app.</p>
+<p>Only on your device. Videos are never uploaded. To delete everything, use Settings &gt; Delete all records, or delete the app.</p>
 <h2>Why does the app ask for Bluetooth?</h2>
 <p>It asks only if you turn on &quot;Use a launch monitor&quot; in Settings. The app then connects over Bluetooth to a compatible golf launch monitor that you own and, in continuous practice, shows the ball speed and club speed, and an estimated carry, total and deviation, after each shot. Only one Bluetooth launch monitor model is supported for now; it is listed under Launch monitor in the app&#x27;s Settings. The feature is optional and off by default, and everything else works without it. The readings stay on your device, unless you turn on one of the watch options described below, which add that shot&#x27;s numbers to the result text.</p>
 <h2>The launch monitor won&#x27;t connect, or the numbers differ from another app.</h2>
@@ -50,6 +50,12 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <p>Check that the option is on in the app&#x27;s Settings and that the system allows it: notifications for GOLF FANS for the notification option, or Live Activities for GOLF FANS for the Apple Watch option. When the system has turned one of these off, the app says so under the switch. Then check that your watch is set to show notifications, or Live Activities, from your device. If nothing appears after that, open Settings &gt; Debug &gt; Detection log right after practicing, tap Share, and send the file.</p>
 <h2>My device plays a sound with every result.</h2>
 <p>With &quot;Show results on Apple Watch&quot; on, &quot;When a new result arrives&quot; starts out as Alert: the system alerts you to each new result, and your device plays the system notification sound with it. Choose No alert in the same place and only the content changes, without a sound.</p>
+<h2>What is AI insights?</h2>
+<p>An optional feature, off by default. Turn it on under AI insights in Settings; the app first shows what will be sent and asks you to confirm. It then adds a short written note to the session summary and the Progress tab, writes one for a single swing when you tap &quot;Explain this swing&quot;, and answers questions you type under &quot;Ask AI&quot;. The AI does not watch your video or judge your swing: the app&#x27;s own rules do the judging, and the AI only puts results the app has already calculated into words. What it writes can be wrong, so go by the app&#x27;s own results. To write the text, a summary of your records and the questions you type are sent to Apple&#x27;s servers (Private Cloud Compute); videos and images are never sent. The Privacy Policy has the details.</p>
+<h2>The AI insights switch is greyed out, or nothing gets written.</h2>
+<p>The feature needs a device that supports Apple Intelligence; on other devices the switch is greyed out and everything else works as before. If a note under the switch says the system isn&#x27;t ready, check that Apple Intelligence is turned on in the system Settings and that your device is online, then try again later. When a note isn&#x27;t written, its card says why: no internet connection, the daily usage limit has been reached, or Apple&#x27;s service isn&#x27;t responding. Tap &quot;Try again&quot; once that is sorted out; after the usage limit, try again later. A note also needs enough swings: at least 3 in a practice session, and at least 5 with one club on the Progress tab.</p>
+<h2>An AI note says something that doesn&#x27;t match my results.</h2>
+<p>The AI can make mistakes; the results, scores and numbers shown by the app are the ones that count. If you would like to report it, open Settings &gt; Debug &gt; Detection log right after it happens, tap Share, and send the file. While AI insights is on, that log includes what was sent, your questions and the replies, so look through it before you send it.</p>
 <h2>Something went wrong during continuous practice.</h2>
 <p>Open Settings &gt; Debug &gt; Detection log right after it happens, tap Share, and send the file with a short description of what you saw.</p>
 <h2>Contact</h2>
@@ -77,6 +83,12 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <p>先確認 App 設定裡的選項開著，而且系統允許：通知那個選項看 GOLF FANS 的通知，Apple Watch 那個選項看 GOLF FANS 的即時動態。系統把它關掉時，App 會在開關底下說明。再確認手錶設定成會顯示來自你裝置的通知或即時動態。還是沒有的話，練習完馬上打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案寄過來。</p>
 <h2>每一桿的結果出來時，裝置都會響一聲。</h2>
 <p>打開「在 Apple Watch 上顯示結果」之後，「新的結果出來時」一開始是「提醒」：每一桿新的結果系統都會提醒你，裝置也會跟著響一聲系統的通知聲。在同一個地方改成「不提醒」，就只換內容、不出聲。</p>
+<h2>「AI 解讀」是什麼？</h2>
+<p>選用的功能，預設是關的。到設定的「AI 解讀」打開；App 會先說明會送出什麼，請你確認。打開之後，本輪摘要與進步分頁會多一小段文字的解讀，揮桿詳情按「解讀這一桿」可以替那一桿寫一段，按「問 AI」可以打字問問題。AI 不看你的影片，也不判定你的揮桿：判定照 App 自己的規則，AI 只把 App 已經算好的結果寫成文字。它寫的可能有錯，請以 App 自己的結果為準。為了寫出這些文字，你的紀錄摘要與你打的問題會送到 Apple 的伺服器（Private Cloud Compute）；影片與畫面不會送出去。細節在隱私權政策裡。</p>
+<h2>「AI 解讀」的開關是灰的，或寫不出來。</h2>
+<p>這個功能需要支援 Apple Intelligence 的裝置；不支援的裝置上開關是灰的，其他功能照常。開關底下寫系統還沒準備好的話，請確認系統的「設定」裡已經打開 Apple Intelligence，而且裝置連得上網路，過一陣子再試。沒有寫成時，卡片上會寫原因：連不上網路、當天的用量用完了，或 Apple 的服務沒有回應。狀況排除之後按「再試一次」；用量用完的話，晚一點再試。另外，桿數要夠才會寫：一輪練習至少 3 桿，進步分頁同一支球桿至少 5 桿。</p>
+<h2>AI 寫的和我的結果對不起來。</h2>
+<p>AI 可能寫錯；請以 App 顯示的結果、評分與數字為準。想回報的話，發生之後馬上打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案寄過來。AI 解讀開著時，這份紀錄裡有送出去的內容、你打的問題與回覆，寄之前請先看過。</p>
 <h2>連續練習時出了狀況。</h2>
 <p>發生之後馬上打開「設定 → 除錯 → 揮桿偵測紀錄」，按「分享」，把檔案連同你看到的狀況一起寄過來。</p>
 <h2>聯絡方式</h2>
@@ -104,6 +116,12 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <p>アプリの設定でオプションがオンになっていること、システムで許可されていることを確認してください。通知のオプションならGOLF FANSの通知、Apple WatchのオプションならGOLF FANSのライブアクティビティです。システム側でオフになっている場合は、アプリのスイッチの下に説明が表示されます。次に、ウォッチがお使いの端末からの通知またはライブアクティビティを表示する設定になっているか確認してください。それでも表示されない場合は、練習の直後に「設定 → デバッグ → 検出ログ」を開き、「共有」をタップしてファイルを送ってください。</p>
 <h2>結果が出るたびに端末から音が鳴ります。</h2>
 <p>「Apple Watchに結果を表示」をオンにすると、「新しい結果が出たとき」は最初「知らせる」になっています。新しい結果が出るたびにシステムが知らせ、端末でもシステムの通知音が鳴ります。同じ場所で「知らせない」を選ぶと、内容だけが切り替わり、音は鳴りません。</p>
+<h2>「AI解説」とは何ですか？</h2>
+<p>任意の機能で、初期設定ではオフです。設定の「AI解説」でオンにします。アプリはまず何が送られるかを表示し、確認を求めます。オンにすると、今回のまとめと「上達」タブに短い解説の文章が加わり、スイング詳細で「このスイングを解説」をタップするとそのスイングの解説が書かれ、「AIに質問」では質問を入力できます。AIは動画を見ませんし、スイングを判定もしません。判定はアプリ自身のルールで行い、AIはアプリが計算済みの結果を文章にするだけです。内容が間違っていることもあるので、アプリ自身の結果を基準にしてください。文章を作るために、記録の要約と入力した質問がAppleのサーバー（Private Cloud Compute）に送られます。動画や画像は送られません。詳しくはプライバシーポリシーをご覧ください。</p>
+<h2>「AI解説」のスイッチがグレーになっている、または解説が書かれない。</h2>
+<p>この機能にはApple Intelligenceに対応した端末が必要です。対応していない端末ではスイッチがグレーになり、ほかの機能はそのまま使えます。スイッチの下にシステムの準備ができていないと表示される場合は、システムの「設定」でApple Intelligenceがオンになっていること、端末がネットワークにつながっていることを確認して、しばらくしてからもう一度お試しください。解説が書かれなかったときは、カードに理由が表示されます。インターネットに接続できない、1日の利用量の上限に達した、Appleのサービスから応答がない、のいずれかです。原因が解消したら「もう一度試す」をタップしてください。利用量の上限に達した場合は、しばらくしてからお試しください。また、解説にはある程度のスイング数が必要です。1回の練習で3スイング以上、「上達」タブでは同じクラブで5スイング以上です。</p>
+<h2>AIの解説が自分の結果と合っていない。</h2>
+<p>AIは間違えることがあります。アプリが表示する結果、点数、数値を基準にしてください。報告していただける場合は、起きた直後に「設定 → デバッグ → 検出ログ」を開き、「共有」をタップしてファイルを送ってください。AI解説がオンの間、このログには送った内容、入力した質問、回答が含まれます。送る前に内容をご確認ください。</p>
 <h2>連続練習中に問題が起きました。</h2>
 <p>起きた直後に「設定 → デバッグ → 検出ログ」を開き、「共有」をタップして、見えた状況の説明と一緒にファイルを送ってください。</p>
 <h2>お問い合わせ</h2>
@@ -131,6 +149,12 @@ a { color: #0e6b4f; overflow-wrap: anywhere; }
 <p>앱 설정에서 옵션이 켜져 있는지, 시스템에서 허용되어 있는지 확인하세요. 알림 옵션이라면 GOLF FANS의 알림, Apple Watch 옵션이라면 GOLF FANS의 실시간 현황입니다. 시스템에서 꺼져 있으면 앱의 스위치 아래에 안내가 표시됩니다. 그런 다음 워치가 사용자 기기의 알림 또는 실시간 현황을 표시하도록 설정되어 있는지 확인하세요. 그래도 나타나지 않으면 연습 직후에 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러 파일을 보내 주세요.</p>
 <h2>결과가 나올 때마다 기기에서 소리가 납니다.</h2>
 <p>&#x27;Apple Watch에 결과 표시&#x27;를 켜면 &#x27;새 결과가 나올 때&#x27;가 처음에는 &#x27;알림&#x27;으로 되어 있습니다. 새 결과가 나올 때마다 시스템이 알려 주고, 기기에서도 시스템 알림음이 울립니다. 같은 곳에서 &#x27;알리지 않음&#x27;을 고르면 내용만 바뀌고 소리는 나지 않습니다.</p>
+<h2>&#x27;AI 해설&#x27;이란 무엇인가요?</h2>
+<p>선택 기능이며 기본적으로 꺼져 있습니다. 설정의 &#x27;AI 해설&#x27;에서 켜세요. 앱이 먼저 무엇이 전송되는지 보여 주고 확인을 요청합니다. 켜면 세션 요약과 향상 탭에 짧은 해설 글이 더해지고, 스윙 상세에서 &#x27;이 스윙 해설하기&#x27;를 누르면 그 스윙에 대한 해설이 작성되며, &#x27;AI에게 질문&#x27;에서 질문을 입력할 수 있습니다. AI는 영상을 보지 않으며 스윙을 판정하지도 않습니다. 판정은 앱 자체의 규칙에 따르고, AI는 앱이 이미 계산한 결과를 글로 옮길 뿐입니다. 내용이 틀릴 수 있으므로 앱 자체의 결과를 기준으로 삼으세요. 글을 만들기 위해 기록 요약과 입력한 질문이 Apple 서버(Private Cloud Compute)로 전송됩니다. 영상과 화면은 전송되지 않습니다. 자세한 내용은 개인정보 처리방침을 참고하세요.</p>
+<h2>&#x27;AI 해설&#x27; 스위치가 회색이거나 해설이 작성되지 않습니다.</h2>
+<p>이 기능을 쓰려면 Apple Intelligence를 지원하는 기기가 필요합니다. 지원하지 않는 기기에서는 스위치가 회색으로 표시되며, 다른 기능은 그대로 쓸 수 있습니다. 스위치 아래에 시스템이 아직 준비되지 않았다고 나오면 시스템 &#x27;설정&#x27;에서 Apple Intelligence가 켜져 있는지, 기기가 네트워크에 연결되어 있는지 확인하고 잠시 후 다시 시도해 주세요. 해설이 작성되지 않으면 카드에 이유가 표시됩니다. 인터넷에 연결할 수 없음, 하루 사용량 한도에 도달함, Apple 서비스가 응답하지 않음 중 하나입니다. 원인이 해결되면 &#x27;다시 시도&#x27;를 누르세요. 사용량 한도에 도달한 경우에는 나중에 다시 시도해 주세요. 또한 해설에는 스윙 수가 어느 정도 필요합니다. 한 번의 연습에서 3스윙 이상, 향상 탭에서는 같은 클럽으로 5스윙 이상입니다.</p>
+<h2>AI 해설이 내 결과와 맞지 않습니다.</h2>
+<p>AI는 틀릴 수 있습니다. 앱이 표시하는 결과, 점수, 수치를 기준으로 삼으세요. 알려 주시려면 문제가 생긴 직후에 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러 파일을 보내 주세요. AI 해설이 켜져 있는 동안에는 이 로그에 전송한 내용, 입력한 질문, 답변이 포함되므로 보내기 전에 내용을 확인해 주세요.</p>
 <h2>연속 연습 중에 문제가 생겼습니다.</h2>
 <p>문제가 생긴 직후에 &#x27;설정 → 디버그 → 스윙 감지 로그&#x27;를 열고 &#x27;공유&#x27;를 눌러, 본 상황에 대한 설명과 함께 파일을 보내 주세요.</p>
 <h2>문의</h2>
